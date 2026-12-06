@@ -5,7 +5,9 @@
 
 Now you have tested assembling a LED charm you can design a similar casing yourself. Keep the same CR2032 battery and RGB LED diode to keep things simple. Start from scratch or reuse previous model.
 
-**Design Questions to answer during workshop:**
+**Example:** Step by step video of how the pentagon from the A1 workshop was designed [youtube.com/watch?v=0O7VjoepDiM](https://www.youtube.com/watch?v=0O7VjoepDiM)
+
+### Design Questions to think about during the workshop:
 
 (I) How should the product appear to the user (light, shape, behaviour)?
 
@@ -14,11 +16,11 @@ Now you have tested assembling a LED charm you can design a similar casing yours
 
 ## Equipment
 
-- A free CAD software like [Onshape](https://www.onshape.com/), [Freecad](https://www.freecad.org/), [Shapr3D](https://www.shapr3d.com/)
-
-- Ruler / Caliper to measure
+- A free CAD software like [CADRS](https://www.cadrs.net/)
 
 - CR2032 Battery (3.2x20mm) and RGB LED diode (6mm) to take measurements (and test to assembly)
+
+- Ruler / Caliper to measure
 
 - 3D printer for testing the design (direct or later)
 
@@ -28,8 +30,17 @@ Now you have tested assembling a LED charm you can design a similar casing yours
 
 ## Preparations
 
+**Design**
+- Download [CADRS](https://www.cadrs.net/) or [use direct in the browser](https://cadrs.net/app/) (no account required)
 
-- Install CAD sofware or create online account
+**Manufacturing**
+
+- Test slice the desgn from [workshop A1](../A1_Assemble_LED_charm/
+readme.md) in a Slicer software suitable for your 3D-printer
+
+- Test print the desgn from [workshop A1](../A1_Assemble_LED_charm/readme.md) design to ensure 3D-printer works for this design
+
+
 
 
 ## Instructions
